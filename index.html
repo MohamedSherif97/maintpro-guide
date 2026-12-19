@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaintPro — من التسجيل لحد التحصيل</title>
+<meta name="description" content="فيديو شرح برنامج MaintPro ودليل الاستخدام المكتوب.">
+<meta name="theme-color" content="#10233d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310233d'/%3E%3Ctext x='32' y='44' font-family='Arial,Helvetica,sans-serif' font-size='34' font-weight='700' fill='%23f2a900' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --navy:#10233d;
+    --navy-soft:#1d3a5f;
+    --amber:#f2a900;
+    --ink:#1a2433;
+    --muted:#5c6b7f;
+    --line:#dde4ee;
+    --bg:#eef2f7;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Segoe UI","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    max-width:560px;
+    margin:0 auto;
+    padding:20px 16px 32px;
+  }
+  header{
+    text-align:center;
+    padding:8px 0 18px;
+  }
+  .brand{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    font-size:22px;
+    font-weight:700;
+    color:var(--navy);
+    letter-spacing:.2px;
+  }
+  .brand .mark{
+    width:30px;height:30px;border-radius:9px;
+    background:var(--navy);
+    color:var(--amber);
+    display:inline-flex;align-items:center;justify-content:center;
+    font-size:17px;font-weight:700;
+  }
+  h1{
+    margin:14px 0 4px;
+    font-size:24px;
+    line-height:1.35;
+    color:var(--navy);
+    font-weight:700;
+  }
+  .tagline{
+    margin:0;
+    color:var(--muted);
+    font-size:15px;
+  }
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:14px;
+    box-shadow:0 6px 22px rgba(16,35,61,.07);
+  }
+  .video-frame{
+    background:#000;
+    border-radius:12px;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+  video{
+    display:block;
+    width:auto;
+    max-width:100%;
+    max-height:70vh;
+    max-height:70svh;
+    background:#000;
+  }
+  .note{
+    margin:10px 2px 0;
+    color:var(--muted);
+    font-size:13.5px;
+  }
+  .actions{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:16px;
+  }
+  .btn{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:700;
+    padding:15px 18px;
+    border-radius:12px;
+    border:1.5px solid transparent;
+    transition:background .15s ease, border-color .15s ease;
+  }
+  .btn-primary{
+    background:var(--amber);
+    color:var(--navy);
+  }
+  .btn-primary:active{background:#d99900}
+  .btn-ghost{
+    background:#fff;
+    color:var(--navy);
+    border-color:var(--navy-soft);
+  }
+  .btn-ghost:active{background:#f3f6fa}
+  .points{
+    list-style:none;
+    margin:18px 0 0;
+    padding:0;
+    display:grid;
+    gap:8px;
+  }
+  .points li{
+    position:relative;
+    padding-right:20px;
+    color:var(--navy-soft);
+    font-size:14.5px;
+  }
+  .points li::before{
+    content:"";
+    position:absolute;
+    right:2px;
+    top:.62em;
+    width:7px;height:7px;
+    border-radius:2px;
+    background:var(--amber);
+  }
+  footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:12.5px;
+    margin-top:26px;
+  }
+  @media (min-width:480px){
+    h1{font-size:27px}
+    .card{padding:18px}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+
+  <header>
+    <div class="brand"><span class="mark">M</span>MaintPro</div>
+    <h1>من التسجيل لحد التحصيل</h1>
+    <p class="tagline">شوف البرنامج وهو شغال، وبعدها جرّبه بنفسك.</p>
+  </header>
+
+  <section class="card">
+    <div class="video-frame">
+      <video controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920">
+        <source src="tutorial.mp4" type="video/mp4">
+        المتصفح ده مش بيدعم تشغيل الفيديو. تقدر تحمّله من <a href="tutorial.mp4">هنا</a>.
+      </video>
+    </div>
+    <p class="note">الفيديو دقيقتين، بيمشي على البرنامج خطوة خطوة من أول تسجيل الشركة لحد تسجيل التحصيل.</p>
+
+    <div class="actions">
+      <a class="btn btn-primary" href="https://maintpro.pythonanywhere.com">ابدأ التجربة — ٣٠ يوم مجانية</a>
+      <a class="btn btn-ghost" href="guide.pdf" download="MaintPro-دليل-الاستخدام.pdf">حمّل دليل الاستخدام (PDF)</a>
+    </div>
+
+    <ul class="points">
+      <li>عروض أسعار وفواتير وزيارات صيانة موقّعة من العميل.</li>
+      <li>متابعة المتأخرات والتحصيل وعقود الصيانة الدورية.</li>
+      <li>مخزون قطع الغيار والمصروفات والأرباح.</li>
+    </ul>
+  </section>
+
+  <footer>MaintPro — نظام إدارة شركات الصيانة</footer>
+
+</main>
+</body>
+</html>
